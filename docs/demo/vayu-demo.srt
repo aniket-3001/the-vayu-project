@@ -1,0 +1,287 @@
+1
+00:00:00,530 --> 00:00:04,460
+Same place, but two very different mornings.
+
+2
+00:00:04,500 --> 00:00:07,380
+On the seventh of October, after rain
+
+3
+00:00:07,420 --> 00:00:10,780
+the air at home read AQI 55.
+
+4
+00:00:10,820 --> 00:00:13,520
+On the twenty-first, the day after Diwali
+
+5
+00:00:13,560 --> 00:00:18,060
+500+ hazardous, GRAP Stage 4.
+
+6
+00:00:18,100 --> 00:00:19,820
+And the parent still has to
+
+7
+00:00:19,860 --> 00:00:22,580
+decide whether we walk to school
+
+8
+00:00:22,620 --> 00:00:25,230
+The Vayu Project answers for one place.
+
+9
+00:00:26,391 --> 00:00:30,071
+City averages hide the street you live on.
+
+10
+00:00:30,111 --> 00:00:33,421
+The nearest monitor can be 4 km away
+
+11
+00:00:33,461 --> 00:00:35,531
+and most apps never say how old a
+
+12
+00:00:35,571 --> 00:00:38,481
+reading is or how far it came from.
+
+13
+00:00:39,791 --> 00:00:44,701
+Vayu gives one clear answer for each place you care about
+
+14
+00:00:44,741 --> 00:00:46,711
+whether it be home, school or work.
+
+15
+00:00:46,751 --> 00:00:49,761
+Every number shows which monitor it came from
+
+16
+00:00:49,801 --> 00:00:51,711
+how far and how fresh.
+
+17
+00:00:51,751 --> 00:00:53,711
+And one rule runs the whole app
+
+18
+00:00:53,751 --> 00:00:56,711
+the code gets to decide and AI only words.
+
+19
+00:00:56,751 --> 00:00:58,711
+A model may reword the advice
+
+20
+00:00:58,751 --> 00:01:01,041
+but every number in it is checked against
+
+21
+00:01:01,081 --> 00:01:04,001
+the facts or the plain text goes out.
+
+22
+00:01:05,223 --> 00:01:10,533
+It runs on AWS CloudFront and S3 serve the app
+
+23
+00:01:10,573 --> 00:01:13,513
+API Gateway and Lambda run the API
+
+24
+00:01:13,553 --> 00:01:15,313
+DynamoDB caches the data
+
+25
+00:01:15,353 --> 00:01:18,783
+and EventBridge refreshes it every 15 minutes.
+
+26
+00:01:18,823 --> 00:01:21,723
+Bedrock rewords answers behind the guardrail
+
+27
+00:01:21,763 --> 00:01:23,963
+Polly speaks them in English and Hindi
+
+28
+00:01:24,003 --> 00:01:26,723
+and Cognito handles optional accounts.
+
+29
+00:01:26,763 --> 00:01:29,973
+The idle cost is about $4.50 a month.
+
+30
+00:01:30,996 --> 00:01:33,656
+It reaches into your room
+
+31
+00:01:33,696 --> 00:01:37,266
+a small unit and ESP32 or Arduino
+
+32
+00:01:37,306 --> 00:01:39,036
+UNO Q with a laser particle
+
+33
+00:01:39,076 --> 00:01:43,236
+sensor sends the room's air to the app over Bluetooth.
+
+34
+00:01:43,276 --> 00:01:44,606
+Now coming to the app.
+
+35
+00:01:45,740 --> 00:01:51,280
+I sign in and add a place by search or Detect my location.
+
+36
+00:01:51,320 --> 00:01:55,520
+I name it home, school or work and say who it is for.
+
+37
+00:01:55,560 --> 00:01:58,730
+Each card shows the air in its own color
+
+38
+00:01:58,770 --> 00:01:59,880
+the nearest monitor
+
+39
+00:01:59,920 --> 00:02:02,690
+its distance and the age of the reading.
+
+40
+00:02:03,769 --> 00:02:06,229
+Open a card.
+
+41
+00:02:06,269 --> 00:02:07,949
+For a school, Vayu says whether the
+
+42
+00:02:07,989 --> 00:02:10,229
+morning assembly should be inside.
+
+43
+00:02:10,269 --> 00:02:12,819
+For a park, the best hour for a walk
+
+44
+00:02:12,859 --> 00:02:14,649
+alerts for GRAP stages, smog
+
+45
+00:02:14,689 --> 00:02:17,599
+stubble burning and rain are also shown
+
+46
+00:02:17,639 --> 00:02:19,449
+labelled as our estimate.
+
+47
+00:02:19,489 --> 00:02:21,539
+The forecast gives today and the next
+
+48
+00:02:21,579 --> 00:02:24,379
+two days and the cleanest hour to go out.
+
+49
+00:02:25,702 --> 00:02:27,622
+The map shows every monitor
+
+50
+00:02:27,662 --> 00:02:31,122
+the wind and the satellite fires from NASA.
+
+51
+00:02:31,162 --> 00:02:33,772
+A fire can be reported with its exact coordinates
+
+52
+00:02:33,812 --> 00:02:36,412
+ready to share with the emergency numbers.
+
+53
+00:02:37,950 --> 00:02:42,000
+AIR Lens draws the air as particles in front of your
+
+54
+00:02:42,040 --> 00:02:45,660
+camera and a time dial slides the haze through the next day.
+
+55
+00:02:48,214 --> 00:02:50,644
+The assistant answers in English or
+
+56
+00:02:50,684 --> 00:02:53,214
+Hindi and speaks the answer aloud.
+
+57
+00:02:53,254 --> 00:02:55,604
+Tell it that Asha walked in the park for
+
+58
+00:02:55,644 --> 00:02:58,694
+40 minutes and Exposure adds it to her day
+
+59
+00:02:58,734 --> 00:03:01,624
+hour by hour, home, school and outdoors.
+
+60
+00:03:03,373 --> 00:03:06,353
+Now, coming to the part that was built by hand
+
+61
+00:03:06,393 --> 00:03:08,773
+the unit connects over Bluetooth and the app
+
+62
+00:03:08,813 --> 00:03:11,913
+shows the room against the air outside live.
+
+63
+00:03:11,953 --> 00:03:14,453
+It is labelled measured from a low cost
+
+64
+00:03:14,493 --> 00:03:17,563
+sensor and never an official reading.
+
+65
+00:03:19,092 --> 00:03:22,932
+Finally, the admin view opened only to the two owners.
+
+66
+00:03:22,972 --> 00:03:24,372
+Aniket and Harsh.
+
+67
+00:03:24,412 --> 00:03:27,072
+It counts screens opened, features used
+
+68
+00:03:27,112 --> 00:03:30,052
+Bluetooth and location results and errors.
+
+69
+00:03:30,092 --> 00:03:32,372
+The journey tab shows how new people fare
+
+70
+00:03:32,412 --> 00:03:33,912
+who comes back the next day
+
+71
+00:03:33,952 --> 00:03:37,132
+what they did first and where they leave sign-in.
+
+72
+00:03:37,172 --> 00:03:39,862
+No names, emails or typed text are stored.
